@@ -1,0 +1,42 @@
+{
+  "profiles": [
+    {
+      "name": "Sonar way",
+      "language": "java",
+      "languageName": "Java",
+      "isInherited": false,
+      "isDefault": true,
+      "activeRuleCount": 479,
+      "activeDeprecatedRuleCount": 0,
+      "rulesUpdatedAt": "2025-10-26T19:37:02+0000",
+      "lastUsed": "2025-11-20T16:37:47+0000",
+      "isBuiltIn": true,
+      "actions": {
+        "edit": false,
+        "setAsDefault": false,
+        "copy": true,
+        "associateProjects": false,
+        "delete": false
+      }
+    },
+    {
+      "name": "Sonar way",
+      "language": "py",
+      "languageName": "Python",
+      "isInherited": false,
+      "isDefault": true,
+      "activeRuleCount": 183,
+      "activeDeprecatedRuleCount": 0,
+      "rulesUpdatedAt": "2025-10-26T19:37:02+0000",
+      "lastUsed": "2025-11-16T15:07:06+00 00",
+      "isBuiltIn": true,
+      "actions": {
+        "edit": false,
+        "setAsDefault": false,
+        "copy": true,
+        "associateProjects": false,
+        "delete": false
+      }
+    }
+  ]
+}
