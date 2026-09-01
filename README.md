@@ -85,5 +85,8 @@ A coleta original das métricas foi realizada previamente utilizando as ferramen
 
 ## 📖 Citação
 
-Caso utilize este dataset ou o material disponibilizado neste repositório, favor citar:  
-[em breve...]
+Caso utilize este dataset ou o material disponibilizado neste repositório, favor citar:
+
+> PEREIRA, Guilherme; ALBUQUERQUE, Matheus; FERREIRA, Victor; SILVA, Gabriel; SANTOS, Jonas; RITO, Pedro. **Avaliação de Qualidade de Código em Projetos Open Source**. *Anais do Computer on the Beach*, v. 17, p. 473–480, 2026. DOI: [10.14210/cotb.v17.p473-480](https://doi.org/10.14210/cotb.v17.p473-480).
+
+**Artigo:** https://periodicos.univali.br/index.php/acotb/article/view/22273
